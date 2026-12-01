@@ -18,7 +18,7 @@ function Logo({ onClick }) {
       className="flex items-center gap-2 text-xl font-extrabold text-primary"
       style={{ fontFamily: '"Plus Jakarta Sans", sans-serif' }}
     >
-      <span className="grid size-8 place-items-center rounded-xl bg-primary text-primary-foreground">+</span>
+      <img src="/favicon.svg" alt="" className="size-8" />
       OpenPharm
     </button>
   )
