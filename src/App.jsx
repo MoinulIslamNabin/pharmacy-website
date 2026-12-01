@@ -6,6 +6,7 @@ import TrustStrip from "@/components/Hero/TrustStrip";
 import ProductGrid from "@/components/Shop/ProductGrid";
 import FilterSidebar from "@/components/Shop/FilterSidebar";
 import CartDrawer from "@/components/Cart/CartDrawer";
+import Footer from "@/components/Footer/Footer";
 import { Toaster } from "@/components/ui/sonner";
 import MEDICINES from "@/data/medicine.json"; // keep your exact file name
 
@@ -131,8 +132,8 @@ export default function App() {
           title={showAll ? "All medicines" : active}
           onAdd={addToCart}
         />
-            </section>
-
+      </section>
+      <Footer onNavigate={setActive} />
       <CartDrawer
         open={cartOpen}
         onOpenChange={setCartOpen}
