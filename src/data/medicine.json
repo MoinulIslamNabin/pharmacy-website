@@ -1,0 +1,12 @@
+[
+  { "id": 1, "brand": "Napa 500", "generic": "Paracetamol", "company": "Beximco", "category": "Pain & Fever", "strength": "500 mg · Tablet", "price": 12, "stock": 0, "expiry": "2027-12-01", "rx": false },
+  { "id": 2, "brand": "Ace 500", "generic": "Paracetamol", "company": "Square", "category": "Pain & Fever", "strength": "500 mg · Tablet", "price": 10, "stock": 240, "expiry": "2028-04-01", "rx": false },
+  { "id": 3, "brand": "Fast", "generic": "Paracetamol", "company": "Renata", "category": "Pain & Fever", "strength": "500 mg · Tablet", "price": 9, "stock": 15, "expiry": "2027-02-01", "rx": false },
+  { "id": 4, "brand": "Seclo 20", "generic": "Omeprazole", "company": "Square", "category": "Gastric", "strength": "20 mg · Capsule", "price": 7, "stock": 180, "expiry": "2027-09-01", "rx": false },
+  { "id": 5, "brand": "Losectil 20", "generic": "Omeprazole", "company": "Eskayef", "category": "Gastric", "strength": "20 mg · Capsule", "price": 7, "stock": 90, "expiry": "2027-02-20", "rx": false },
+  { "id": 6, "brand": "Sergel 40", "generic": "Esomeprazole", "company": "Healthcare", "category": "Gastric", "strength": "40 mg · Capsule", "price": 10, "stock": 0, "expiry": "2027-03-01", "rx": false },
+  { "id": 7, "brand": "Moxacil 500", "generic": "Amoxicillin", "company": "Square", "category": "Antibiotics", "strength": "500 mg · Capsule", "price": 14, "stock": 75, "expiry": "2027-06-15", "rx": true },
+  { "id": 8, "brand": "Zimax 500", "generic": "Azithromycin", "company": "Square", "category": "Antibiotics", "strength": "500 mg · Tablet", "price": 60, "stock": 12, "expiry": "2027-05-01", "rx": true },
+  { "id": 9, "brand": "Comet 500", "generic": "Metformin", "company": "Square", "category": "Diabetes", "strength": "500 mg · Tablet", "price": 3, "stock": 400, "expiry": "2028-07-01", "rx": true },
+  { "id": 10, "brand": "Alatrol", "generic": "Cetirizine", "company": "Square", "category": "Allergy", "strength": "10 mg · Tablet", "price": 5, "stock": 300, "expiry": "2028-02-01", "rx": false }
+]
